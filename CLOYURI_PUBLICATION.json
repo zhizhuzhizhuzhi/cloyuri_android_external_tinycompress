@@ -1,0 +1,8 @@
+{
+  "path": "external/tinycompress",
+  "repository": "cloyuri_android_external_tinycompress",
+  "source_revision": "9b8c8a53cbd93ac4bbea94e4ec95148b259f0fd4",
+  "history": "current source snapshot; upstream ancestry is not included",
+  "excluded_files": [],
+  "verified_upstream_test_keys": []
+}
